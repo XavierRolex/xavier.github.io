@@ -7,7 +7,7 @@ body{min-height:100vh;display:grid;justify-items:center;align-content:center;bac
 .hero{position:relative;z-index:0;padding:150px 24px 28px;text-align:center}
 .banner{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .banner::before,.banner::after{content:"";position:absolute;inset:0}
-.banner::before{background:url(assets/banner.jpg) 72% 30%/cover;animation:reveal 2.4s ease-out backwards,drift 16s ease-in-out 2.4s infinite alternate}
+.banner::before{background:url(banner.jpg) 72% 30%/cover;animation:reveal 2.4s ease-out backwards,drift 16s ease-in-out 2.4s infinite alternate}
 .banner::after{background:linear-gradient(#0000 15%,#0008 50%,#000b 78%,var(--panel))}
 .banner i{position:absolute;z-index:1;border-radius:50%;opacity:0;background:radial-gradient(#f5dca0cc,transparent 70%);mix-blend-mode:screen;animation:bokeh var(--t) linear var(--d) infinite}
 .ring{position:relative;width:128px;height:128px;margin:0 auto;animation:pop .9s .4s cubic-bezier(.2,1.4,.4,1) backwards}
